@@ -1,8 +1,11 @@
 {
-  "tag": "8.6.2-1",
-  "url": "https://github.com/streamlink/windows-builds/releases/download/8.6.2-1/streamlink-8.6.2-1-py314-x86_64.zip",
-  "sha256": "329eb05252a3dbc8d8c5b8b6857b41acf61df4fd818545a8ee322f3740b6caa1",
-  "prefix": "streamlink-8.6.2-1-py314-x86_64/",
+  "tag": "8.6.3-1",
+  "url": "https://github.com/streamlink/windows-builds/releases/download/8.6.3-1/streamlink-8.6.3-1-py315-x86_64.zip",
+  "sha256": "3b1f1470d4b135080a8107ca2917379ca3ff5acadbcdc215568b79eea1450497",
+  "prefix": "streamlink-8.6.3-1-py315-x86_64/",
   "ffmpegBuildCommit": "7def83d2a56f837b9dbb4b46e0d8b4617fa44cca",
-  "ffmpegBuild": "ffmpeg-n9.0.1-6-g9d4ca21220-win64-gpl-9.0"
+  "ffmpegBuild": "ffmpeg-n9.0.1-6-g9d4ca21220-win64-gpl-9.0",
+  "pythonDllSha256": "6a4a3cbf529ec7af3386685dc6561657d52f3f68b7c43b91907d1857bd608428",
+  "ffmpegSha256": "78ead654133d8f35978fe22d982998f568f29efef07505045914ff51b8fd6eb0",
+  "ffmpegBuildInfoSha256": "75d370e83ddec61ee862ee6880e986bf18a91ff98ec3491961775e7bdfb0a5a0"
 }

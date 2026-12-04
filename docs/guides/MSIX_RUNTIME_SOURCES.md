@@ -1,11 +1,13 @@
 # MSIX runtime provenance and sources
 
+> Historical 8.6.2-1 evidence. For Store 1.5.4 runtime 8.6.3-1, use [the update evidence](MSIX_RUNTIME_1.5.4.md); old Python/Streamlink/certifi pins do not cover the update. Default source scripts now prepare the 1.5.4 update; use -Historical only for the original companion.
+
 The user authorized bundling on 2026-10-14. Applies only to the Microsoft Store
 candidate; GitHub installers retain their existing dependency behavior.
 
 ## Runtime
 
-`src-tauri/msix/runtime.json` pins Streamlink Windows portable 8.6.2-1 by official
+`src-tauri/msix/runtime.json` originally pinned Streamlink Windows portable 8.6.2-1 by official
 release URL and SHA256. `prepare-msix-runtime.ps1` checks the digest, prefix,
 case-insensitive duplicate paths, traversal, symlinks, required files and bounded
 unpacked size before extracting to fresh staging. It never executes downloaded code.
@@ -20,7 +22,7 @@ libx264 and other libraries. Do not describe this binary as LGPL-only.
 ## Prepare corresponding sources (download only)
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/prepare-msix-sources.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/prepare-msix-sources.ps1 -Historical
 ```
 
 Requires curl, tar and authenticated GitHub CLI for public Actions artifacts.
@@ -38,7 +40,7 @@ upstream Docker/build scripts or extract their tarballs with elevated privileges
 To assemble the verified local archives and review notes without unpacking them:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bundle-msix-sources.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bundle-msix-sources.ps1 -Historical
 ```
 
 Output: `target/msix/BlinkStream-1.5.0-runtime-sources.zip` (about 2.12 GB, separate

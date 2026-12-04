@@ -1,0 +1,702 @@
+[
+  {
+    "changed": true,
+    "file": "bin/streamlink.exe",
+    "bytes": 108737,
+    "previousSha256": "fbda11d97508190f8b150f7e2b8b21def2c5cf40e982a8009b3567a35c8cae75",
+    "sha256": "0e48da5b4285000d5121f92a1570ce1f8686695f91c3b17ea933cc0005985f1c"
+  },
+  {
+    "changed": true,
+    "file": "bin/streamlinkw.exe",
+    "bytes": 102594,
+    "previousSha256": "f64d1d471b5a8859bc476a4ca3bf71f97435fb133495a9a0f554b65cd921e44e",
+    "sha256": "9dcbca23de050882c328e7005bb816f6e77155dd7c8b0ece699c4790c722ff7e"
+  },
+  {
+    "changed": false,
+    "file": "ffmpeg/ffmpeg.exe",
+    "bytes": 144862208,
+    "previousSha256": "78ead654133d8f35978fe22d982998f568f29efef07505045914ff51b8fd6eb0",
+    "sha256": "78ead654133d8f35978fe22d982998f568f29efef07505045914ff51b8fd6eb0"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/_brotli.cp315-win_amd64.pyd",
+    "bytes": 872960,
+    "previousSha256": null,
+    "sha256": "d5a500f0668010ea1a441796a925c9e00a513350ddc4be3b7f02ff0b7936a41f"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/_cffi_backend.cp315-win_amd64.pyd",
+    "bytes": 181760,
+    "previousSha256": null,
+    "sha256": "41f528cda715179bed45be6913f48aa07ae34c2c04f7ebbd74740632096d213d"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/charset_normalizer/cd.cp315-win_amd64.pyd",
+    "bytes": 119296,
+    "previousSha256": null,
+    "sha256": "a673fbfc2e6e63e0817dffa2745e7f24aa39845d20fe7da3979d48f6afd771bd"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/charset_normalizer/md.cp315-win_amd64.pyd",
+    "bytes": 210944,
+    "previousSha256": null,
+    "sha256": "e5bc67ba723aea88709dfcfdce5c647df732621a94ed5bfc0bcd8141b80f866f"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_ARC4.pyd",
+    "bytes": 10752,
+    "previousSha256": "86034a8f19205858c2165358bff30face2e5ec05069873946cb5b251f03c61d9",
+    "sha256": "fa751179e2250e5e14a63deb2936d1779ced3efe42c7a235d2193a9de7e1965f"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_chacha20_avx2_bmi2.pyd",
+    "bytes": 16896,
+    "previousSha256": null,
+    "sha256": "155e80d2bae4714d7bb65a60a1545cffeccb98fc27c634374ad972b76995d072"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_chacha20.pyd",
+    "bytes": 16384,
+    "previousSha256": "81a92b4b2dcc32a2becca98976bd1bbfd03b18456759bb1a2872062f9acd357f",
+    "sha256": "341b17c8fdf9bcedc42d37fc56a7160173e81b6f402ae251c3688e3e1708850f"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_pkcs1_decode.pyd",
+    "bytes": 15360,
+    "previousSha256": "de5dc0272144645f00bb8d55b643d30d5773f7e19a09173765e271033d9ee2e4",
+    "sha256": "ac7196929847c42dc5ed5703a3dcbd2094f38e2e6d38c4a57e2553715898eab6"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_aes.pyd",
+    "bytes": 30208,
+    "previousSha256": "8c48965cbfef918f32799ea2e5a1583590fefedaab7d1fb5200e3d83bfba4bbc",
+    "sha256": "2e8b4a482bace75664f01a2c41ab698c88c623d92ea6f1151bd84568dfdba92e"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_aesni.pyd",
+    "bytes": 15360,
+    "previousSha256": "3d262dbecf4145a2eff795f65bbba645a9637d4b95d391a03fdb09e259a70ba4",
+    "sha256": "a9a3f72954948f56b4ba627e1e47c8ddca5ca0a24670737eceb45ca2788eb621"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_arc2.pyd",
+    "bytes": 16384,
+    "previousSha256": "1bf75b257eb3f69218b6ee5edb473b43febad189ca03fef46ee06ea220ebd82d",
+    "sha256": "75c031e67d81fc38dfe7fe253c25c0793e4fb632aeaae6356f12778d9af285a1"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_blowfish.pyd",
+    "bytes": 17920,
+    "previousSha256": "1484c4489d052195990f50b98e9ff490cecff5b27e54fd07c8be7d9acfa4f178",
+    "sha256": "11dbcf58b583055e52157e89886c868a4b48cd96c6999ab2aeab9f9e1b289b76"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_cast.pyd",
+    "bytes": 20992,
+    "previousSha256": "86386046e81641eafc07efde40496d9f5afc490e5c71f9c566628c428da2b5e3",
+    "sha256": "c14c2263911357793795a94f13e05e7027c3284464bfe00b036899a55a5d0988"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_cbc.pyd",
+    "bytes": 11264,
+    "previousSha256": "813e19dd9a68d47d97e9743732b2e231da13f2993f675c13e8d7469457fe822d",
+    "sha256": "071a904b7939b7b863a74bf015adc7a4deac7982e745a1aa77a991d56cfa5517"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_cfb.pyd",
+    "bytes": 11264,
+    "previousSha256": "189760c4140cf06bcb9a3a82f3270644fa32a38e5bdbbc9682809a59096d510d",
+    "sha256": "9f8411cf1cab6989c6532f2b9439f0a8e5d7cfe731d10226beeef0d83464da96"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_ctr.pyd",
+    "bytes": 14336,
+    "previousSha256": "c015c4bc19e174be879eeb397526662e3ca3dc9957c9376f9481a659e9e8ddf1",
+    "sha256": "b00d866a925237a7a56554ce3000c0507c60c8cda6b29833c86790a169e447c5"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_des.pyd",
+    "bytes": 12800,
+    "previousSha256": "d087fddaa7ddef790fcb37f39ead8c0c25375cb134ff991da8d6ae1a556ec171",
+    "sha256": "476f14a0236b49be0b9c4c24f75f27ace44dde47e86a5a5171a20e8eef857c7b"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_des3.pyd",
+    "bytes": 12800,
+    "previousSha256": "747eeffe5bb93e6d32fd106edd7911b67f23b2ac6b1db643788e5a7173eefede",
+    "sha256": "6fa4fa76c619e0c10f84e0c8104ab13f4f9c6f7149d23f9240a088e57e33597d"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_ecb.pyd",
+    "bytes": 9728,
+    "previousSha256": "8449f513033adc4892bdb9006f03c89675b4cda0484ec3f2a069a0ea34200fc4",
+    "sha256": "05efa5ee147770ba32c80fdd08b71131196d120cd63ce5cd9f5b91046e1aa037"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_eksblowfish.pyd",
+    "bytes": 24576,
+    "previousSha256": "b9cac9878ab277dbd6399dc7d9d4658d9162931abbf43d8f3b96747498870b56",
+    "sha256": "2a56c9e5afd5ca753af380e04d1f7a47dd619315dab3e22cc8e9b7a06753f6d0"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_ocb.pyd",
+    "bytes": 16896,
+    "previousSha256": "76ab071746f2db2f64ddf7e50bb69ac98ddf41084d3926974ae40b4811da3e24",
+    "sha256": "8e9caf7f637ada6637427c93f2f8e130c1a4fcd2ab4356cf50a6ea65d5a13118"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_raw_ofb.pyd",
+    "bytes": 10752,
+    "previousSha256": "c5f8eaabb2f148aeb596f09aa505d7a45cd3f41a09af84d998e517e072293aa6",
+    "sha256": "32a906cbf1c7188645e2153aa132b02fe7740b34921cfd8449bba987bd8e4e77"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_Salsa20_avx2_bmi2.pyd",
+    "bytes": 13824,
+    "previousSha256": null,
+    "sha256": "b3272ad4ef81ded4a7831b136ab5065e1bcb4cc293a1ad96da269d374006b81b"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Cipher/_Salsa20.pyd",
+    "bytes": 13824,
+    "previousSha256": "7e95dd84cc84e99a8a761ad275b301b7f8bdef558d1cbb321a86b46a3aff7522",
+    "sha256": "0776e49ad12c6d4813d2e2600fb7ad28da81fb7be5b875cda13c4c44e1af1d61"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_BLAKE2b.pyd",
+    "bytes": 12288,
+    "previousSha256": "9f772ce6edff2cd9c4167a3c1c7c4715b733a8962932f1b783202e5c94f396e2",
+    "sha256": "f90b0a33118324132e69cd9babb4779b1d6aa705ed23867bed2ce14a5411a250"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_BLAKE2s.pyd",
+    "bytes": 12288,
+    "previousSha256": "4923a8b86e32009575e528b06f2ff7100aa70b831bbde192683e11da329b43c6",
+    "sha256": "8f0e222495fee1c1e73ea42ed85431abbebacd53043a3ffbaf57a1f8a28797da"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_ghash_clmul.pyd",
+    "bytes": 12800,
+    "previousSha256": "74c6bae57879c174dcb011510568256a46e871c374d1a191256841375cca7ad1",
+    "sha256": "92fef895e6724759e817e5de2dba60f834e1124ac67de705414fee6e2cc622cb"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_ghash_portable.pyd",
+    "bytes": 14848,
+    "previousSha256": "2c187f364c1f627a309931913a00d865e53f86e05bea014877a6e054af28cd16",
+    "sha256": "59c356637845819dbef470a7cde26a75d86131118126c7b7fb2c9e904baca283"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_k12_avx2_bmi2.pyd",
+    "bytes": 24064,
+    "previousSha256": null,
+    "sha256": "cfa616b3a30b3d225dac1da4501353d68f136954e823fa5a2f6a8a4603974301"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_k12.pyd",
+    "bytes": 17920,
+    "previousSha256": null,
+    "sha256": "c6ef903248fc0960c8657ffcfc1c96da70a8908114dc7efb1fd30d590c46492c"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_keccak_avx2_bmi2.pyd",
+    "bytes": 15872,
+    "previousSha256": null,
+    "sha256": "38decc422f26ec2a67f2b1e805217650b2854e3b719897ab0c00a6f0f6525735"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_keccak.pyd",
+    "bytes": 16384,
+    "previousSha256": "6bece9bfcbeafc215e2e28586a86bcc1611beb09ea1c42c97243fa649e48f04b",
+    "sha256": "0c90bc05fcb8aff9f1a156573529d86f31912605d87ff7c76a459d78932647a2"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_MD2.pyd",
+    "bytes": 12800,
+    "previousSha256": "2bd1974083f0b7117ecc99c99ea83d3a1853dd702098d0ff7b1a133da0db195f",
+    "sha256": "9b8f994f429712542dcd269274d61a6e3b7d8642bf0fdd20d933185e0eabb817"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_MD4.pyd",
+    "bytes": 11776,
+    "previousSha256": "7429b77b53f343cf961d4f40bae24f857fd687970f4ef0b3b422bba2185afffd",
+    "sha256": "eb427fbd3e0793fe4b76569ec5caba4e9aa39130bc180f1737617317fd490e00"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_MD5.pyd",
+    "bytes": 14336,
+    "previousSha256": "f8c9eab7121dc73e627c3c135c6cf4cb5a29fa9d821a9da4aa0f0b295ddf6d2d",
+    "sha256": "1cb35731b540a5007d9b08a058a6d1cd6ec7f341b13d0c8a9584cf8ebdb2d0cd"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_poly1305.pyd",
+    "bytes": 11776,
+    "previousSha256": "717652d47bbce7c49e74f1926fbfb871a219f803ed55907d2afc80e841d36138",
+    "sha256": "216167342905787f9b5df20cc6318adbe962c88f98ed9f2f9edcfad6f7341560"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_RIPEMD160.pyd",
+    "bytes": 17920,
+    "previousSha256": "25549e599398740c71c154f43c1fc8f44061553df1561ca2f8cdd73d5cf80678",
+    "sha256": "7a3ef65cd2daa3028c2e3e184bd8fc54d559c7164f281a3fd57bc510205956fb"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_SHA1.pyd",
+    "bytes": 16384,
+    "previousSha256": "46029bc5fb201a27eb1de136dc6214f53d2ed69c77156ed6f92de5df7f5e739d",
+    "sha256": "fa1a99dd7dd8b0a21ceb5d2364c7b7e6e4ee07bac4c7da9f1a73bb8f26f076be"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_SHA224_shani.pyd",
+    "bytes": 14848,
+    "previousSha256": null,
+    "sha256": "f2a91275698507a16ead35c78c157dd721aeae46a2286728865eb48d4d54852b"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_SHA224.pyd",
+    "bytes": 23552,
+    "previousSha256": "c83bf50d85d9923e668b28db1848b5020832dbbf45f3af32165ec4e5808f4062",
+    "sha256": "0ff96630396206c6c4fee7a16acf7b373b5cc902a22af230ad18d13de34aea0d"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_SHA256_shani.pyd",
+    "bytes": 14848,
+    "previousSha256": null,
+    "sha256": "7c529f1da85143fcae521cd5b5f649d260e00b0d8140970d65da20cb3c3c56b7"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_SHA256.pyd",
+    "bytes": 23552,
+    "previousSha256": "c7a1dfad970a5f1dd8f498e8a092a8356b490b1836fdf213c29eb82a8b8fd719",
+    "sha256": "a8dc548fbe8f2cdd0ae65c1ee68ed8819fa803bb31fb993f4d9e0711caefd6a1"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_SHA384.pyd",
+    "bytes": 27648,
+    "previousSha256": "46824c5bf8fad4c04fdc26ca2bb8227c23223eceae29ebed748973971fab65de",
+    "sha256": "fc0adef2380feb06df73243809115ae15fd4eb4d37a3054cea910bd98ac7b160"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Hash/_SHA512.pyd",
+    "bytes": 28160,
+    "previousSha256": "77b2fc06a72aa46c81cf5120ec78adc581ef2ce36ec3c188d1fc7b750b64c4c1",
+    "sha256": "d4782850077bb495186f670b513e2e2fa5df4881903ab5b9f79ea2ad555acbeb"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Math/_nat_bmi2_adx.pyd",
+    "bytes": 60416,
+    "previousSha256": null,
+    "sha256": "868303d30e66509249ec1b55a83e68761ba473bea1721a8a9c11b1d2820c81af"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Math/_nat.pyd",
+    "bytes": 41984,
+    "previousSha256": null,
+    "sha256": "381fda0055dbebdafe1aac190f3d558e9136a1197d730786c4c0cfee929b5e54"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Protocol/_scrypt.pyd",
+    "bytes": 13312,
+    "previousSha256": "9a09dc5377d0827d803a694f9fa90ab24d0c6fb8a289ebaa59d67092be6dbadc",
+    "sha256": "1ec656d41e41b90a06d5c82e32953d18e9aaba3531a326e0caff46b76f76fc08"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/PublicKey/_curve25519.pyd",
+    "bytes": 23552,
+    "previousSha256": "3efb04a182e355a68094aae290fbea1e3ac8788980ac5a284f460f088955e250",
+    "sha256": "b4b12455bc2abe30bf28e45e0d3f47b32d9c0b0ab79c79d3271d6142a3759df2"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/PublicKey/_ec_nat_bmi2_adx.pyd",
+    "bytes": 136192,
+    "previousSha256": null,
+    "sha256": "27ddc7d44beffca47a3b538e48551900a375e111542e8c3b95f5adbd61ecb61b"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/PublicKey/_ec_nat.pyd",
+    "bytes": 141824,
+    "previousSha256": null,
+    "sha256": "caa7cf568c276ea520b838b89230365bd06d3c36ae1ace112c915bcbbd7beb4b"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/PublicKey/_ed25519.pyd",
+    "bytes": 79360,
+    "previousSha256": "becf1ca8bb51c148178f983cf6081b3194165d9cb9771fcd0204391530944cc3",
+    "sha256": "06405f08f0032d60de2c92a69f3aebaddef16ef58705069a6a879a57d9c730d6"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/PublicKey/_mldsa_avx2_bmi2.pyd",
+    "bytes": 226816,
+    "previousSha256": null,
+    "sha256": "d60893a991c70da3a4ab88f049b8d7fa147132b7b8cae0297e05f3bb910c9f02"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/PublicKey/_mldsa.pyd",
+    "bytes": 143360,
+    "previousSha256": null,
+    "sha256": "16db871e0e30fd077f27433c36475d85d7f5d6e8a0bff5da1e38b4efca090cbf"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/PublicKey/_mlkem_avx2_bmi2.pyd",
+    "bytes": 235008,
+    "previousSha256": null,
+    "sha256": "c32391ce8305c00b55805876fd9cda0157a0eaaaf32ab7611b2832d5276d3b63"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/PublicKey/_mlkem.pyd",
+    "bytes": 185344,
+    "previousSha256": null,
+    "sha256": "8e0a0a433238859f1b5ff43f7f753ad0ce6147bdee76ed407029f7d10e4c16fc"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Util/_cpuid_c.pyd",
+    "bytes": 10240,
+    "previousSha256": "ddbdeca031abc9a86a17a189ed342e0b8fb4d802bbc54ea130d0382a67e014ef",
+    "sha256": "5ae5523787b53dcd4a5bcc63898d2cdb2254f1df1c5c473668487c8662eb1f00"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/Crypto/Util/_strxor.pyd",
+    "bytes": 10752,
+    "previousSha256": "99d109c07803416565163bb59d970f3198d2ca2622f9607b699eead81ca9a4da",
+    "sha256": "acab35fa1a42cac4590cffa758ad05af9cf8b5c158f53a58f8377884ad8236e8"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/lxml/_elementpath.cp315-win_amd64.pyd",
+    "bytes": 149504,
+    "previousSha256": null,
+    "sha256": "3486e45f4ff0c38b68e372bdce5a90be724b56923fc78ffc96e7639af3c6291f"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/lxml/builder.cp315-win_amd64.pyd",
+    "bytes": 88576,
+    "previousSha256": null,
+    "sha256": "1768b3bca330f79999541f476b49f6f3f5fcbddca28d1e2f0fe9d4f7e06edea7"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/lxml/etree.cp315-win_amd64.pyd",
+    "bytes": 4092416,
+    "previousSha256": null,
+    "sha256": "6e3eb27de606b089503048fe60be537a1c1cc0c5d98c91973eafc5b4a4070605"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/lxml/objectify.cp315-win_amd64.pyd",
+    "bytes": 1754624,
+    "previousSha256": null,
+    "sha256": "ef07d1cd57e5e1a767a3335976fb4278967547e0e7fea00822b5d7bb795a0f67"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/lxml/sax.cp315-win_amd64.pyd",
+    "bytes": 121344,
+    "previousSha256": null,
+    "sha256": "f6001eeedf78402e6efa8f9ef7106019ec90f1a6f307436106a3f698e72d9367"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/lxml/html/_difflib.cp315-win_amd64.pyd",
+    "bytes": 376832,
+    "previousSha256": null,
+    "sha256": "b4680f67cefc6b4a011b460910b838a7379b454512d73332de58821f2f318cff"
+  },
+  {
+    "changed": true,
+    "file": "pkgs/lxml/html/diff.cp315-win_amd64.pyd",
+    "bytes": 239104,
+    "previousSha256": null,
+    "sha256": "4c8004fd351a66e56a644d64369b75980b0b2597cd7660d126847aedb6023b3d"
+  },
+  {
+    "changed": true,
+    "file": "Python/python.exe",
+    "bytes": 92160,
+    "previousSha256": "79030e23af61ad173a3ef982f67d319e61364ba9efe465e0ab812d85e61a3ab6",
+    "sha256": "40eda412e5207778358d701d783a3236cd9746e0fee12ab479c2d7a7287d5bc9"
+  },
+  {
+    "changed": true,
+    "file": "Python/python315.dll",
+    "bytes": 7404544,
+    "previousSha256": null,
+    "sha256": "6a4a3cbf529ec7af3386685dc6561657d52f3f68b7c43b91907d1857bd608428"
+  },
+  {
+    "changed": true,
+    "file": "Python/python315.zip",
+    "bytes": 4739962,
+    "previousSha256": null,
+    "sha256": "e5ccd9e3b7d6be98a99c6e024d941cbf52ff0e1de1bd8e3661dcb0e960ab90ef"
+  },
+  {
+    "changed": true,
+    "file": "Python/pythonw.exe",
+    "bytes": 90624,
+    "previousSha256": "190af77f7fe348aa3a7bfd30cf28fe3958aee8fab514f6637fbfded815327d53",
+    "sha256": "f8f8217edfe6731af02fcc398b3eb5ded63d952339a00a6b97bbe6e2eccd8be2"
+  },
+  {
+    "changed": false,
+    "file": "Python/vcruntime140_1.dll",
+    "bytes": 49792,
+    "previousSha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f",
+    "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f"
+  },
+  {
+    "changed": false,
+    "file": "Python/vcruntime140.dll",
+    "bytes": 124544,
+    "previousSha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066",
+    "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_asyncio.pyd",
+    "bytes": 67072,
+    "previousSha256": "39c1cb1f612e724859ae96e36c4350812cc70ede8da6eb9586faae3b10f14659",
+    "sha256": "ba95bf4904365210146ecc18763c52b59fe56ebb6130a23eecda69a4be66c2c2"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_bz2.pyd",
+    "bytes": 81408,
+    "previousSha256": "04d9ab299870690adf470b5d9cea981e7df6872f6f3037648866f1aeb839f80f",
+    "sha256": "3a8ac262db81747daa7f7ded56f61eb4215c33ced2529911a94d88319c3f4015"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_ctypes.pyd",
+    "bytes": 137728,
+    "previousSha256": "60031598a4c61dc0633f323ec4c678b613813d22927c427785e1eb3f68244654",
+    "sha256": "3020a16d39a01f32bbeaca6e6d17d837236baff55574ec986413c241c6e6e9e8"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_decimal.pyd",
+    "bytes": 387072,
+    "previousSha256": "b865dd103c82654226f3bc78176f862e9c9d17296a756b48401d6d44813dc27c",
+    "sha256": "85539ae343c47b76abd78e3849e86502f69c676b6d3c20dfeaefad4ea7c944eb"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_elementtree.pyd",
+    "bytes": 134144,
+    "previousSha256": "dbdaa94e38e46c7e62508e5afcb32ff3eed49d43eb37650d60e1679ec188b0e5",
+    "sha256": "cf797485f88e17f38f441781bc01adef58e700313a1d1554d6e4e35e0ace11a7"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_hashlib.pyd",
+    "bytes": 55808,
+    "previousSha256": "9457886cb14ce68dc6cf8fa40fb8f0ba527d5c88a8d31bdd8caf42a96cae2749",
+    "sha256": "5085af7140e7f7a5dd3c53b12eace3764860d3dffa9be59996da46caa0c7602b"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_lzma.pyd",
+    "bytes": 161792,
+    "previousSha256": "4efc84ca75ff5c8dc29c66fc52a3cd04dc0948344ff5f94df3dcd64759d62d2b",
+    "sha256": "8c35932bc5b77a69f8c6936a589999ba9e295718508af85b02ee88b386cb573b"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_multiprocessing.pyd",
+    "bytes": 24576,
+    "previousSha256": "32128693f78ef68e91acf03b89032060ede0b5c87ba267384c111a4a181f7825",
+    "sha256": "708ee0eadd644319d3d0b7f8f98de055de28ef96fe0d2f756a898e2cb925160c"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_overlapped.pyd",
+    "bytes": 44544,
+    "previousSha256": "7d5a2708d41a4aa63998cb8610d4d6e56637fa8cb6cff1e63d972720bd622b41",
+    "sha256": "a3a4a8dc807d411b3e8e9b9ee134397fa1bb3ed5c6a1be523934f99e6fe82319"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_queue.pyd",
+    "bytes": 22016,
+    "previousSha256": "76484eb266bd8f239a18735758c1799a1e34eec513ab2fef098d230e22b29942",
+    "sha256": "ee1d0f8cd79a4346e049c80512075e88ae3b5efa04cd12cdb8918201895117f7"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_remote_debugging.pyd",
+    "bytes": 181248,
+    "previousSha256": "7d504cf4be837fcc346248fd076732185f2a63e2bd6671602e9301b16f7577bf",
+    "sha256": "d9d386e534fce295f3befbabd5dbaf35aa5089e6e60109b81872dbf119f05d42"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_socket.pyd",
+    "bytes": 76288,
+    "previousSha256": "6abbaa0a28482088eac1ea646ebef7073eb0a71413149b0f124db640ef69997d",
+    "sha256": "a311a45601ae3a83c38c9be5b748d9e16d65cb285194cc631abeda76d765b1eb"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_sqlite3.pyd",
+    "bytes": 109568,
+    "previousSha256": "f0044598312568c2021280d4a95cbb29ffe2fb93a7dabfd897ec266e1a2ae712",
+    "sha256": "0011a9cd16148f0e04022f4c07612e533150a66dd2f5788a5196eb2702f2d300"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_ssl.pyd",
+    "bytes": 190976,
+    "previousSha256": "41e1fb8a9af9a11d2df53b0b4e28137b6e3eb9767c46e38cca110f4ec4c49324",
+    "sha256": "24d999f95a6a171b7d6931b2403bbfc8f9396ff0908d9aec444ea72719c276a7"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_uuid.pyd",
+    "bytes": 14336,
+    "previousSha256": "28d99c19df37b86657c533b2a83a2ecb611b29e7fcbd03abac61f71ede6a389a",
+    "sha256": "8123b4abedf5faa2a3d2d632cd55f5df52f4d56e2dd33e1d3f08478f3d431ed8"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_wmi.pyd",
+    "bytes": 26112,
+    "previousSha256": "a6c005254f720c9cd1503309d8228980c0b849e627fca71c275306499820a1bc",
+    "sha256": "27cfa1dd931fd0a7a4ebd6704df57c062624d76aff0ad6c46717b6c30c29a49c"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_zoneinfo.pyd",
+    "bytes": 38400,
+    "previousSha256": "32c8ad917963de79caeaa573e797989e817293ad0e59e835f0a93e51f81836cc",
+    "sha256": "2aa8af4fa3d9504530215d61e7858a5ad0cbc9918c01f9a38d89f9c759d2cf98"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/_zstd.pyd",
+    "bytes": 488960,
+    "previousSha256": "ecb0acf5fb0335ccb4e5cd9825e59cb4a536317b334183de079ba349aa6615b7",
+    "sha256": "e4ad31cd8f2abea4eb507a21d753e0919cc95eddc6c2313c6c3fb33ff4e4ad58"
+  },
+  {
+    "changed": false,
+    "file": "Python/DLLs/libcrypto-3.dll",
+    "bytes": 6021880,
+    "previousSha256": "75495fe0e079ab00d49be740d3c710a0b94e3f74f9648cb7cc9f768fc7f52319",
+    "sha256": "75495fe0e079ab00d49be740d3c710a0b94e3f74f9648cb7cc9f768fc7f52319"
+  },
+  {
+    "changed": false,
+    "file": "Python/DLLs/libffi-8.dll",
+    "bytes": 39696,
+    "previousSha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a",
+    "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a"
+  },
+  {
+    "changed": false,
+    "file": "Python/DLLs/libssl-3.dll",
+    "bytes": 1308920,
+    "previousSha256": "8957182a9c385bfd9f3f790921de2ddc614cf91f99edbed4e9e5446a46504e32",
+    "sha256": "8957182a9c385bfd9f3f790921de2ddc614cf91f99edbed4e9e5446a46504e32"
+  },
+  {
+    "changed": false,
+    "file": "Python/DLLs/libtommath.dll",
+    "bytes": 81408,
+    "previousSha256": "2d760fefb452665b6af8c8d9d29f3a8378f10fc0847cdd9938ea0cb5edf1d573",
+    "sha256": "2d760fefb452665b6af8c8d9d29f3a8378f10fc0847cdd9938ea0cb5edf1d573"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/pyexpat.pyd",
+    "bytes": 221696,
+    "previousSha256": "3249c1f054b0bdd344880f90bfb0ca9c4808a9da48fd86ab3b7fe3fcced37f8c",
+    "sha256": "9bd4a3b4adf56ce2c0ebe6deb4c2fd54b38640a59716d60736ecd6103b7d8c50"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/select.pyd",
+    "bytes": 19456,
+    "previousSha256": "f09b29f2573681dc8e86150dae32852d69decbd3bad6ea150c39b3504e689996",
+    "sha256": "d92df2a77090d347cd3f47af3545b8cd74d257b13554771a69b14e60175555a6"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/sqlite3.dll",
+    "bytes": 1586176,
+    "previousSha256": "5bb7becaf9eeb3478fa2a91eb9f927e5681335fc43be01ed23206fe0266e4aca",
+    "sha256": "378f994ed184b24f8f5af67ec883fc266794726d87590e0caa111197cf788d0f"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/unicodedata.pyd",
+    "bytes": 740352,
+    "previousSha256": "977d4719828f67b07664c422498457c8098acf110a1798c3e31b3f18c3845b58",
+    "sha256": "1be39651a91e1fb4b8311ec34807d884d03371360b462e4439a69f7af372e7c6"
+  },
+  {
+    "changed": true,
+    "file": "Python/DLLs/winsound.pyd",
+    "bytes": 18944,
+    "previousSha256": "dbc090046cd4231eb9a99c6b0eb91da3c068cc3db766107dc9edaeb6fa647a9c",
+    "sha256": "762aeed9c96457a03639f92319195512975ba014e4a5a5b584c6cde8591c6a10"
+  }
+]

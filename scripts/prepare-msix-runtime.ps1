@@ -46,8 +46,15 @@ try {
         [IO.Compression.ZipFileExtensions]::ExtractToFile($entry, $target, $false)
     }
 } finally { $zip.Dispose() }
-foreach ($required in @('bin\streamlink.exe', 'ffmpeg\ffmpeg.exe', 'Python\python.exe', 'LICENSE.txt', 'Python\LICENSE.txt', 'ffmpeg\LICENSE.txt', 'ffmpeg\BUILDINFO.txt')) {
+foreach ($required in @('bin\streamlink.exe', 'ffmpeg\ffmpeg.exe', 'Python\python.exe', 'Python\python315.dll', 'LICENSE.txt', 'Python\LICENSE.txt', 'ffmpeg\LICENSE.txt', 'ffmpeg\BUILDINFO.txt')) {
     if (-not (Test-Path -LiteralPath (Join-Path $destination $required) -PathType Leaf)) { throw "Missing runtime file: $required" }
+}
+foreach ($check in @(
+    @{ file='Python\python315.dll'; hash=$pin.pythonDllSha256 },
+    @{ file='ffmpeg\ffmpeg.exe'; hash=$pin.ffmpegSha256 },
+    @{ file='ffmpeg\BUILDINFO.txt'; hash=$pin.ffmpegBuildInfoSha256 }
+)) {
+    if ((Get-FileHash -LiteralPath (Join-Path $destination $check.file) -Algorithm SHA256).Hash.ToLowerInvariant() -ne $check.hash) { throw "Runtime component mismatch: $($check.file)" }
 }
 Copy-Item -LiteralPath (Join-Path $runtimeRoot 'src-tauri\msix\runtime.json') -Destination (Join-Path $destination 'PROVENANCE.json')
 Write-Host "Verified portable runtime staged with original licenses ($total bytes)."

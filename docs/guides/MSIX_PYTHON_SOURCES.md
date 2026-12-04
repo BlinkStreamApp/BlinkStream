@@ -1,5 +1,7 @@
 # Portable Python runtime — copyleft source supplement
 
+> Historical 8.6.2-1 evidence. For Store 1.5.4 runtime 8.6.3-1, use [the update evidence](MSIX_RUNTIME_1.5.4.md); old Python/Streamlink/certifi pins do not cover the update. Default source scripts now prepare the 1.5.4 update; use -Historical only for the original companion.
+
 Runtime: Streamlink Windows portable 8.6.2-1. Reviewed: 2026-10-17.
 
 The original runtime retains notices for all 23 Python distributions. Inspection of

@@ -1,12 +1,15 @@
+param([switch]$Historical)
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 Add-Type -AssemblyName System.IO.Compression
 $bundleRoot = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..\src-tauri\target\msix'))
-$sources = Join-Path $bundleRoot 'sources'
+$sources = Join-Path $bundleRoot 'sources-1.5.4'
+if ($Historical) { $sources = Join-Path $bundleRoot 'sources' }
 $inventoryFile = Join-Path $sources 'source-inventory.json'
 $inventory = Get-Content -Raw $inventoryFile | ConvertFrom-Json
-$output = Join-Path $bundleRoot 'BlinkStream-1.5.0-runtime-sources.zip'
+$output = Join-Path $bundleRoot 'BlinkStream-1.5.4-runtime-update-sources.zip'
+if ($Historical) { $output = Join-Path $bundleRoot 'BlinkStream-1.5.0-runtime-sources.zip' }
 $temporary = Join-Path $bundleRoot ('sources-' + [guid]::NewGuid().ToString('N') + '.zip')
 function Source-Digest([string]$Path) {
     $hash = [Security.Cryptography.SHA256]::Create()
@@ -18,12 +21,16 @@ try {
     $zip = [IO.Compression.ZipFile]::Open($temporary, [IO.Compression.ZipArchiveMode]::Create)
     try {
         foreach ($item in $inventory) {
-            if ($item.file -notmatch '^[a-z0-9/-]+\.(tar\.gz|tar\.xz)$' -or $item.file.Contains('..')) { throw 'Unsafe source inventory path' }
+            if ($item.file -notmatch '^[A-Za-z0-9_-][A-Za-z0-9_./-]*\.(tar\.gz|tar\.xz)$' -or $item.file.Contains('..')) { throw 'Unsafe source inventory path' }
             $path = Join-Path $sources $item.file
             if ((Source-Digest $path) -ne $item.sha256 -or (Get-Item $path).Length -ne $item.bytes) { throw "Source inventory mismatch: $($item.file)" }
             [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, $path, $item.file, [IO.Compression.CompressionLevel]::NoCompression) | Out-Null
         }
         [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, $inventoryFile, 'source-inventory.json') | Out-Null
+        if (-not $Historical) { [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, (Join-Path $PSScriptRoot '..\docs\guides\MSIX_RUNTIME_1.5.4.md'), 'RUNTIME_UPDATE.md') | Out-Null }
+        if (-not $Historical) {
+            foreach ($name in @('runtime.json', 'runtime-binary-inventory.json')) { [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, (Join-Path $PSScriptRoot ('..\src-tauri\msix\' + $name)), $name) | Out-Null }
+        }
         [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, (Join-Path $PSScriptRoot '..\docs\guides\MSIX_RUNTIME_SOURCES.md'), 'PREPARATION_AND_REVIEW.md') | Out-Null
         [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, (Join-Path $PSScriptRoot '..\src-tauri\msix\THIRD_PARTY.txt'), 'THIRD_PARTY.txt') | Out-Null
         [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, (Join-Path $PSScriptRoot '..\docs\guides\MSIX_BUILDING_RUNTIME.md'), 'BUILDING_RUNTIME.md') | Out-Null
