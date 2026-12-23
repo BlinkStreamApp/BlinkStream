@@ -55,10 +55,45 @@ test('Store runtime is pinned and never falls back to downloading at app startup
   const runtime = readJSON('../src-tauri/msix/runtime.json')
   assert.match(runtime.url, /^https:\/\/github.com\/streamlink\/windows-builds\/releases\/download\//)
   assert.match(runtime.sha256, /^[a-f0-9]{64}$/)
-  assert.equal(runtime.prefix, 'streamlink-8.6.2-1-py314-x86_64/')
+  assert.equal(runtime.prefix, 'streamlink-8.6.3-1-py315-x86_64/')
   const native = readFileSync(new URL('../src-tauri/src/lib.rs', import.meta.url), 'utf8')
   const dependencies = native.slice(native.indexOf('pub fn ensure_runtime_dependencies'), native.indexOf('let system_streamlink', native.indexOf('pub fn ensure_runtime_dependencies')))
   assert.match(dependencies, /microsoft-store/)
   assert.match(dependencies, /ensure_ffmpeg_path/)
   assert.doesNotMatch(dependencies, /run_winget_install/)
+})
+
+test('Store 1.5.4 source update covers installed packages and exact binary checks', () => {
+  const inputs = readJSON('../src-tauri/msix/runtime-update-sources.json')
+  assert.equal(inputs.length, 26)
+  assert.equal(new Set(inputs.map(input => input.file)).size, inputs.length)
+  for (const input of inputs) {
+    assert.match(input.sha256, /^[a-f0-9]{64}$/)
+    assert.ok(input.bytes > 0)
+    assert.match(input.url, /^https:\/\/(codeload.github.com|files.pythonhosted.org)\//)
+  }
+  assert.ok(inputs.some(input => input.package === 'brotli' && input.version === '1.2.1'))
+  assert.ok(inputs.some(input => input.package === 'certifi' && input.version === '2026.10.23'))
+  const runtime = readJSON('../src-tauri/msix/runtime.json')
+  assert.equal(runtime.sha256, '3b1f1470d4b135080a8107ca2917379ca3ff5acadbcdc215568b79eea1450497')
+  const prepare = readFileSync(new URL('./prepare-msix-runtime.ps1', import.meta.url), 'utf8')
+  for (const field of ['pythonDllSha256', 'ffmpegSha256', 'ffmpegBuildInfoSha256']) {
+    assert.match(runtime[field], /^[a-f0-9]{64}$/)
+    assert.ok(prepare.includes(`$pin.${field}`))
+  }
+})
+test('Store binary inventory preserves FFmpeg and identifies Python ABI migration', () => {
+  const binaries = readJSON('../src-tauri/msix/runtime-binary-inventory.json')
+  const runtime = readJSON('../src-tauri/msix/runtime.json')
+  assert.equal(binaries.length, 100)
+  assert.equal(new Set(binaries.map(item => item.file)).size, binaries.length)
+  assert.equal(binaries.filter(item => item.changed).length, 93)
+  for (const item of binaries) {
+    assert.match(item.sha256, /^[a-f0-9]{64}$/)
+    assert.ok(item.bytes > 0)
+    assert.equal(item.changed, item.sha256 !== item.previousSha256)
+  }
+  assert.equal(binaries.find(item => item.file === 'ffmpeg/ffmpeg.exe').changed, false)
+  assert.equal(binaries.find(item => item.file === 'Python/python315.dll').sha256, runtime.pythonDllSha256)
+  assert.ok(!binaries.some(item => item.file.includes('python314')))
 })

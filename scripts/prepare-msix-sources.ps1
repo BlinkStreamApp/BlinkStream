@@ -1,3 +1,24 @@
+param([switch]$Historical)
+# The 1.5.4 update companion complements, rather than replaces, historical FFmpeg sources.
+if (-not $Historical) {
+    $ErrorActionPreference = 'Stop'
+    $root = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
+    $destination = Join-Path $root 'src-tauri/target/msix/sources-1.5.4'
+    New-Item -ItemType Directory -Force $destination | Out-Null
+    $inventory = Get-Content -Raw (Join-Path $root 'src-tauri/msix/runtime-update-sources.json') | ConvertFrom-Json
+    foreach ($item in $inventory) {
+        if ($item.file -notmatch '^[A-Za-z0-9_.-]+\.tar\.gz$' -or $item.file.Contains('..') -or $item.url -notmatch '^https://(codeload.github.com|files.pythonhosted.org)/') { throw 'Unsafe source input' }
+        $target = Join-Path $destination $item.file
+        if (-not (Test-Path -LiteralPath $target)) {
+            & curl.exe --fail --location --proto '=https' --proto-redir '=https' --output $target $item.url
+            if ($LASTEXITCODE -ne 0) { throw "Source download failed: $($item.file)" }
+        }
+        if ((Get-FileHash -LiteralPath $target -Algorithm SHA256).Hash.ToLowerInvariant() -ne $item.sha256 -or (Get-Item -LiteralPath $target).Length -ne $item.bytes) { throw "Source mismatch: $($item.file)" }
+    }
+    Copy-Item -LiteralPath (Join-Path $root 'src-tauri/msix/runtime-update-sources.json') -Destination (Join-Path $destination 'source-inventory.json')
+    Write-Host 'Verified 1.5.4 update sources. Historical FFmpeg/cache and pycountry editable inputs remain required; see MSIX_RUNTIME_1.5.4.md.'
+    return
+}
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 $sourceRoot = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..\src-tauri\target\msix\sources'))

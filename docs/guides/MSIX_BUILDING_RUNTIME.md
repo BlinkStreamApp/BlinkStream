@@ -1,5 +1,7 @@
 # Bundled runtime: source and build map
 
+> Historical 8.6.2-1 evidence. For Store 1.5.4 runtime 8.6.3-1, use [the update evidence](MSIX_RUNTIME_1.5.4.md); old Python/Streamlink/certifi pins do not cover the update. Default source scripts now prepare the 1.5.4 update; use -Historical only for the original companion.
+
 Applies to BlinkStream 1.5.0/1.5.1/1.5.2/1.5.3 MSIX, portable runtime 8.6.2-1. The tools are unmodified
 upstream executables launched as separate processes. Source archives are shipped
 in the separate `BlinkStream-1.5.0-runtime-sources.zip`; SHA256 values and upstream

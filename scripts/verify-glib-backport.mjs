@@ -3,9 +3,9 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
-// Registry glib 0.18.5 + upstream security fix + two explicit lifetimes; see ADR-014.
+// Registry glib 0.18.5 + upstream security fix + compiler syntax fixes; see ADR-014.
 const EXPECTED_FILES = 121
-const EXPECTED_TREE = '6a710a7a136a4a1a53e1ca3ec6f17e3efd48ae34bf54e7145ee0e59599e2c09b'
+const EXPECTED_TREE = '83f45857c2eaec88f76ef3f2a6066b524daa7d8990a3ed2eb7f046f270d528cf'
 
 export function verifyGLibBackport(root = fileURLToPath(new URL('../src-tauri/vendor/glib/', import.meta.url))) {
   root = resolve(root)

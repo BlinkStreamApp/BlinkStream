@@ -50,10 +50,12 @@ jobs:
       - name: Frontend tests
         run: pnpm test
 
-      - name: Dependency vulnerability checks
-        run: |
-          pnpm audit
-          python3 scripts/audit-rust-osv.py
+      - name: Frontend dependency vulnerability check
+        run: pnpm audit
+
+      - name: Rust dependency vulnerability check
+        if: ${{ !cancelled() }}
+        run: python3 scripts/audit-rust-osv.py
 
       - name: Companion and refresh security regressions
         run: |

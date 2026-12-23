@@ -1,7 +1,7 @@
 BlinkStream — third-party runtime notices
 
 This package includes the unmodified Streamlink Windows portable distribution
-8.6.2-1 (Streamlink 8.6.2, embedded Python 3.14.8, FFmpeg GPL build).
+8.6.3-1 (Streamlink 8.6.3, embedded Python 3.15.2, Brotli 1.2.1, FFmpeg GPL build).
 Provenance and the pinned download SHA256: runtime/streamlink/PROVENANCE.json.
 
 Streamlink: BSD-2-Clause; copyright and full license in
@@ -22,12 +22,10 @@ runtime/streamlink/pkgs/*dist-info and other upstream license directories.
 No ownership of these components is claimed by APX Studio.
 BlinkStream invokes these tools as separate processes, not linked Rust libraries.
 
-Corresponding source companion: BlinkStream-1.5.0-runtime-sources.zip, supplied
-separately from the MSIX. It contains pinned FFmpeg, Python and Streamlink source
-archives, upstream build scripts/patches, the upstream FFmpeg dependency source
-cache and a SHA256 inventory. See BUILDING_RUNTIME.md in that companion.
+The FFmpeg build is unchanged. Its source, build scripts, patches and dependency
+source cache are in BlinkStream-1.5.0-runtime-sources.zip. See BUILDING_RUNTIME.md.
 
-Source download (same runtime in BlinkStream 1.5.0, 1.5.1, 1.5.2 and 1.5.3):
+Source download (unchanged FFmpeg build):
 https://github.com/BlinkStreamApp/BlinkStream/releases/download/v1.5.0/BlinkStream-1.5.0-runtime-sources.zip
 SHA256: f3bd70b2068668b6cfaa035ad405e1fb4d9b78a3327e90b586884d141befe0db
 Size: 2,116,378,839 bytes. This separate download is not required to run the app.
@@ -36,3 +34,9 @@ Build instructions and the complete observed FFmpeg configure line are included.
 Distributor: APX Studio, contacto.apxstudio@gmail.com.
 Original copyright/license notices are preserved. No bit-for-bit rebuild,
 patent clearance, legal certification or Microsoft Store certification is claimed.
+
+Updated runtime source supplement: BlinkStream-1.5.4-runtime-update-sources.zip.
+Includes pinned CPython, Windows build scripts, Streamlink and Python package
+source archives. Obtain it from the distributor alongside this package.
+The older companion covers FFmpeg. The separate pycountry source supplement
+includes the iso-codes inputs and generator.

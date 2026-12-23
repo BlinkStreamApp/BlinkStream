@@ -6,7 +6,7 @@ authors = ["BlinkStream Team"]
 license = "MIT"
 repository = ""
 edition = "2021"
-rust-version = "1.88.0"
+rust-version = "1.92.0"
 
 [lib]
 name = "blinkstream_lib"
@@ -16,7 +16,7 @@ crate-type = ["staticlib", "cdylib", "rlib"]
 microsoft-store = []
 
 [build-dependencies]
-tauri-build = { version = "2.6.2", features = [] }
+tauri-build = { version = "2.8.0", features = [] }
 
 [dependencies]
 sha2 = "0.10"
@@ -30,11 +30,11 @@ log = "0.4"
 # del event loop). Tauri 2 ya depende transitivamente de tokio, pero
 # necesitamos declararlo para usar `spawn_blocking` desde este crate.
 tokio = { version = "1", features = ["rt", "rt-multi-thread", "macros", "sync", "time", "net"] }
-tauri = { version = "2.11.2", features = ["unstable", "macos-private-api"] }
+tauri = { version = "=2.13.0", features = ["unstable", "macos-private-api"] }
 tauri-plugin-log = "2"
 tauri-plugin-process = "2"
 tauri-plugin-opener = "2"
-tauri-plugin-dialog = "2"
+tauri-plugin-dialog = { version = "=2.8.0", default-features = false, features = ["xdg-portal"] }
 wait-timeout = "0.2"
 regex-lite = "0.1"
 reqwest = { version = "0.12", default-features = false, features = ["json", "stream", "native-tls", "rustls-tls", "rustls-tls-webpki-roots"] }

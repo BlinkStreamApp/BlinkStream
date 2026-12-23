@@ -25,6 +25,6 @@ it.each(featureLanguages)('Store runtime source download is accessible and trans
   expect(screen.getByRole('link', { name: recentTranslations[language]['about.website'] })).toHaveAttribute('href', 'https://apxstudio.es/')
   expect(screen.getByRole('link', { name: recentTranslations[language]['about.support'] })).toHaveAttribute('href', 'mailto:contacto.apxstudio@gmail.com')
   expect(sources).toHaveAttribute('href', 'https://github.com/BlinkStreamApp/BlinkStream/releases/download/v1.5.0/BlinkStream-1.5.0-runtime-sources.zip')
-  expect(screen.getByText(/Source download \(same runtime/)).toHaveTextContent('f3bd70b2068668b6cfaa035ad405e1fb4d9b78a3327e90b586884d141befe0db')
+  expect(screen.getByText(/Source download \(unchanged FFmpeg build\)/)).toHaveTextContent('f3bd70b2068668b6cfaa035ad405e1fb4d9b78a3327e90b586884d141befe0db')
   expect(check).not.toHaveBeenCalled()
 })

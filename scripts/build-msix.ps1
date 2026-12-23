@@ -50,8 +50,10 @@ try {
     foreach ($asset in (Get-Content -Raw (Join-Path $msixStage 'icon-assets.json') | ConvertFrom-Json)) {
         if (-not $resourceDump.Contains($asset.name)) { throw "Icon missing from PRI: $($asset.name)" }
     }
-    foreach ($relative in @('runtime\streamlink\bin\streamlink.exe', 'runtime\streamlink\ffmpeg\ffmpeg.exe', 'runtime\streamlink\Python\python314.dll')) {
-        if ((Get-MsixDigest (Join-Path $verification $relative)) -ne (Get-MsixDigest (Join-Path $msixPackageDir $relative))) { throw "Packaged runtime hash mismatch: $relative" }
+    # Verify every runtime file, including dependency metadata, licenses and provenance.
+    foreach ($file in (Get-ChildItem -LiteralPath (Join-Path $msixPackageDir 'runtime') -Recurse -File)) {
+        $relative = $file.FullName.Substring($msixPackageDir.Length + 1)
+        if ((Get-MsixDigest (Join-Path $verification $relative)) -ne (Get-MsixDigest $file.FullName)) { throw "Packaged runtime hash mismatch: $relative" }
     }
     $msixHash = Get-MsixDigest $msixFile
     $metadata | Add-Member -NotePropertyName sha256 -NotePropertyValue $msixHash
