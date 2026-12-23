@@ -23,7 +23,7 @@ SHA-256 del `.crate` original, contrastado con Cargo.lock antes de parchear:
 La corrección funcional solo modifica `src/variant_iter.rs`. El CI estricto con Rust moderno
 también exige explicitar dos lifetimes ya inferidos como `'a`: `StashMut<'a, P, Self>` en
 `translate.rs` y `FromValue<'a>` en `value.rs`. No cambian API ni comportamiento y no se
-desactivan advertencias. Esas son las únicas tres diferencias de archivos respecto al registry.
+desactivan advertencias. Con Rust 1.92 se explicitan los demás lifetimes señalados por el compilador y se retiran tres pares de paréntesis redundantes. El archivo del arreglo funcional conserva sus bytes.
 `scripts/verify-glib-backport.mjs`
 comprueba la huella exacta del árbol parcheado; `.gitattributes` conserva sus bytes.
 CI ejecuta regresiones de iteración en Linux con optimizaciones de release, además del
