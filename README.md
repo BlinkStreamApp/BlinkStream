@@ -148,7 +148,7 @@ the native updater does not replace the system package manager.
 ### Prerequisites
 
 - **Git**, **Node.js 22.12+** and **pnpm 10**.
-- **Rust via rustup**: this repository pins **1.88.0** in `rust-toolchain.toml`.
+- **Rust via rustup**: this repository pins **1.92.0** in `rust-toolchain.toml`.
 - **Streamlink and FFmpeg** installed and available in PATH.
 - **Windows:** Visual Studio Build Tools with **Desktop development with C++**, Windows SDK and WebView2 Runtime.
 - **macOS:** Xcode Command Line Tools (`xcode-select --install`).
@@ -260,7 +260,7 @@ account data and recent history without deleting preferences or shared Twitch co
 
 | Layer | Technology |
 |-------|------------|
-| **Desktop shell** | Tauri 2.11, Rust 1.88.0, Tokio, platform webviews |
+| **Desktop shell** | Tauri 2.13, Rust 1.92.0, Tokio, platform webviews |
 | **Frontend** | React 19, Tailwind CSS 4, Phosphor icons |
 | **Build tooling** | Vite 8, Node.js 22.12+, pnpm 10 |
 | **Streaming / recording** | hls.js 1.6, external Streamlink and FFmpeg |
